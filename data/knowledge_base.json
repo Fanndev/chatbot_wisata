@@ -1,0 +1,135 @@
+[
+  {
+    "id": "dest_001",
+    "category": "destinasi",
+    "title": "Bali - Pulau Dewata",
+    "content": "Bali adalah destinasi wisata paling populer di Indonesia yang dikenal sebagai Pulau Dewata. Terletak di antara Pulau Jawa dan Lombok, Bali menawarkan keindahan alam yang memukau, budaya Hindu yang kaya, pantai eksotis, dan kehidupan malam yang semarak. Destinasi utama di Bali antara lain: Kuta (pantai dan belanja), Seminyak (resort mewah dan restoran), Ubud (seni budaya dan alam), Nusa Dua (resort bintang 5 dan water sport), Tanah Lot (pura di atas batu karang), Uluwatu (pura tebing dan pertunjukan Kecak). Bali juga terkenal dengan kerajinan tangan, ukiran, lukisan, dan tekstil tradisional. Mata uang yang digunakan adalah Rupiah (IDR). Bahasa yang digunakan adalah Bahasa Indonesia dan Bahasa Bali.",
+    "tags": ["bali", "pantai", "budaya", "indonesia", "destinasi", "pura", "ubud"]
+  },
+  {
+    "id": "dest_002",
+    "category": "destinasi",
+    "title": "Yogyakarta - Kota Budaya",
+    "content": "Yogyakarta atau Jogja adalah kota budaya dan seni yang kaya sejarah di Pulau Jawa. Dikenal sebagai pusat kebudayaan Jawa, Yogyakarta menawarkan berbagai atraksi wisata budaya dan sejarah. Destinasi utama: Candi Borobudur (Warisan Dunia UNESCO, candi Buddha terbesar di dunia), Candi Prambanan (Warisan Dunia UNESCO, candi Hindu), Keraton Yogyakarta (istana sultan), Malioboro (kawasan belanja dan seni), Pantai Parangtritis (pantai legendaris selatan Jawa), Gunung Merapi (gunung berapi aktif). Yogyakarta terkenal dengan batik, wayang kulit, keris, dan seni pertunjukan tradisional. Kuliner khas: Gudeg, Bakpia, Soto Ayam Yogya. Suhu rata-rata 25-32°C sepanjang tahun.",
+    "tags": ["yogyakarta", "jogja", "budaya", "borobudur", "prambanan", "jawa", "candi", "batik"]
+  },
+  {
+    "id": "dest_003",
+    "category": "destinasi",
+    "title": "Raja Ampat - Surga Bawah Laut",
+    "content": "Raja Ampat adalah kepulauan yang terletak di Papua Barat, Indonesia, dikenal sebagai salah satu destinasi snorkeling dan diving terbaik di dunia. Kepulauan ini memiliki keanekaragaman hayati laut yang luar biasa dengan lebih dari 1.500 spesies ikan dan 537 jenis karang. Pulau-pulau utama: Waigeo, Batanta, Salawati, Misool. Atraksi utama: diving dan snorkeling, bird watching (Cendrawasih), manjat bukit Wayag, pantai tersembunyi. Cara mencapai Raja Ampat: terbang ke Sorong, lalu naik speedboat ke Waisai. Waktu terbaik berkunjung: Oktober-April. Biaya masuk wisata ditetapkan oleh pemerintah daerah. Tersedia homestay dan resort ekologis.",
+    "tags": ["raja ampat", "papua", "diving", "snorkeling", "bawah laut", "karang", "ikan"]
+  },
+  {
+    "id": "dest_004",
+    "category": "destinasi",
+    "title": "Lombok - Surga Tersembunyi",
+    "content": "Lombok adalah pulau yang terletak di sebelah timur Bali, dikenal dengan pantai pasir putih, Gunung Rinjani, dan budaya Sasak yang unik. Destinasi utama: Pantai Senggigi, Gili Trawangan/Meno/Air (tiga pulau kecil terkenal tanpa kendaraan bermotor), Gunung Rinjani (3.726 mdpl, pendakian populer), Desa Sade (desa tradisional Sasak), Pantai Kuta Lombok (berbeda dengan Kuta Bali). Lombok lebih tenang dan belum seramai Bali. Kuliner khas: Ayam Taliwang, Plecing Kangkung, Sate Bulayak. Cara mencapai: penerbangan langsung ke Bandara Internasional Zainuddin Abdul Madjid atau feri dari Bali.",
+    "tags": ["lombok", "gili", "rinjani", "sasak", "pantai", "nusa tenggara"]
+  },
+  {
+    "id": "dest_005",
+    "category": "destinasi",
+    "title": "Labuan Bajo - Gerbang Komodo",
+    "content": "Labuan Bajo adalah kota pelabuhan di ujung barat Flores, NTT, yang menjadi gerbang menuju Taman Nasional Komodo. Destinasi utama: Pulau Komodo (habitat asli Komodo Dragon/Varanus komodoensis), Pulau Rinca, Pantai Pink (pantai pasir merah muda langka), Pulau Padar (pemandangan panorama spektakuler), Manta Point (menyelam bersama pari manta), Gua Batu Cermin. Labuan Bajo kini menjadi destinasi super premium Indonesia. Waktu terbaik: April-Agustus. Cara mencapai: penerbangan langsung dari Bali, Jakarta, atau kota besar lainnya. Tersedia paket wisata kapal Phinisi untuk island hopping.",
+    "tags": ["labuan bajo", "komodo", "flores", "NTT", "dragon", "pari manta", "diving"]
+  },
+  {
+    "id": "hotel_001",
+    "category": "akomodasi",
+    "title": "Panduan Memilih Hotel di Bali",
+    "content": "Bali memiliki berbagai pilihan akomodasi dari budget hingga mewah. Kategori akomodasi: (1) Hostel/Guesthouse: Rp 100.000 - 300.000/malam, cocok untuk backpacker. (2) Hotel Bintang 2-3: Rp 300.000 - 800.000/malam, fasilitas standar dengan kolam renang. (3) Hotel Bintang 4-5: Rp 800.000 - 5.000.000/malam, fasilitas premium, spa, restoran fine dining. (4) Villa Private Pool: Rp 1.500.000 - 20.000.000/malam, privasi tinggi. Kawasan rekomendasi berdasarkan budget: Budget - Kuta, Legian, Seminyak bagian dalam. Mid-range - Seminyak, Canggu, Sanur. Luxury - Nusa Dua, Jimbaran, Ubud. Tips memilih hotel: pesan jauh hari terutama peak season (Juli-Agustus, Desember-Januari), cek ulasan di platform booking, perhatikan jarak ke atraksi wisata.",
+    "tags": ["hotel", "akomodasi", "bali", "villa", "resort", "hostel"]
+  },
+  {
+    "id": "hotel_002",
+    "category": "akomodasi",
+    "title": "Panduan Akomodasi di Yogyakarta",
+    "content": "Yogyakarta menyediakan berbagai pilihan penginapan dari yang ekonomis hingga mewah. Area populer: Malioboro (dekat pusat belanja dan transportasi), Prawirotaman (kawasan seni dan kafe), Kotabaru (tenang dan dekat museum). Harga: Hostel/Losmen Rp 80.000 - 200.000/malam. Hotel Melati/Bintang 2 Rp 200.000 - 500.000/malam. Hotel Bintang 3-4 Rp 500.000 - 2.000.000/malam. Hotel Bintang 5 Rp 2.000.000+/malam. Rekomendasi: Untuk wisata budaya pilih area Malioboro atau Kotabaru, dekat dengan Keraton dan museum. Untuk menikmati kuliner malam, area Prawirotaman sangat direkomendasikan.",
+    "tags": ["hotel", "yogyakarta", "jogja", "malioboro", "penginapan", "losmen"]
+  },
+  {
+    "id": "tour_001",
+    "category": "paket_wisata",
+    "title": "Paket Wisata Bali 5 Hari 4 Malam",
+    "content": "Paket wisata Bali 5 Hari 4 Malam untuk 2 orang mencakup: Day 1: Arrival, check-in hotel, Pantai Kuta sunset. Day 2: Temple Tour - Tanah Lot, Ulun Danu Beratan, Uluwatu + pertunjukan Kecak malam. Day 3: Ubud Tour - Tegalalang Rice Terrace, Monkey Forest, Pasar Ubud, kelas memasak. Day 4: Nusa Penida Trip - Kelingking Beach, Angel's Billabong, Crystal Bay (opsional snorkeling). Day 5: belanja souvenir, check-out, bandara. Harga estimasi sudah termasuk: hotel bintang 3, transportasi AC, guide, tiket masuk, makan pagi. Harga mulai Rp 3.500.000/orang. Tidak termasuk: tiket pesawat, makan siang/malam, pengeluaran pribadi.",
+    "tags": ["paket wisata", "bali", "tour", "5 hari", "ubud", "nusa penida", "uluwatu"]
+  },
+  {
+    "id": "tour_002",
+    "category": "paket_wisata",
+    "title": "Paket Wisata Yogyakarta 3 Hari 2 Malam",
+    "content": "Paket wisata Yogyakarta 3 Hari 2 Malam mencakup: Day 1: Arrival Yogyakarta, Malioboro street, Alun-alun Kidul, Kasongan Pottery Village. Day 2: Borobudur (sunrise optional), Prambanan, Keraton Yogyakarta, Museum Sonobudoyo. Day 3: Parangtritis Beach, Gumuk Pasir (sandboarding), Wayang Kulit show, departure. Fasilitas: hotel bintang 3, transportasi AC, guide berbahasa Indonesia/Inggris, tiket masuk, makan pagi. Harga mulai Rp 1.800.000/orang. Tersedia add-on: Sunrise di Borobudur (tambah Rp 350.000/orang), Volcano Tour Merapi (tambah Rp 400.000/orang), Kelas Batik (tambah Rp 200.000/orang).",
+    "tags": ["paket wisata", "yogyakarta", "borobudur", "prambanan", "3 hari", "malioboro"]
+  },
+  {
+    "id": "tour_003",
+    "category": "paket_wisata",
+    "title": "Paket Diving Raja Ampat 7 Hari 6 Malam",
+    "content": "Paket Diving Premium Raja Ampat 7 Hari 6 Malam (Live-aboard Phinisi): Itinerary: Day 1: Jakarta/Bali - Sorong - boarding Phinisi. Day 2-6: Diving 3-4 kali/hari di spot terbaik (Manta Sandy, Melissa's Garden, Cape Kri, Blue Magic, Sardine Reef). Day 7: Disembark Sorong - pulang. Kapasitas kapal: 8-10 pax. Fasilitas: kamar AC, makanan 3x/hari + snack, peralatan diving lengkap, dive master profesional. Minimal sertifikasi: Open Water Diver. Harga: Rp 25.000.000 - 40.000.000/orang tergantung kapal. Tidak termasuk: tiket pesawat, biaya nitrox, tip crew. Waktu terbaik: Oktober - April.",
+    "tags": ["raja ampat", "diving", "live-aboard", "phinisi", "paket", "premium"]
+  },
+  {
+    "id": "tips_001",
+    "category": "tips_perjalanan",
+    "title": "Tips Perjalanan ke Bali",
+    "content": "Tips penting untuk berwisata ke Bali: (1) Waktu terbaik: April-Juni dan September-Oktober (low season, lebih sepi dan murah). Peak season: Juli-Agustus dan Desember-Januari (ramai dan mahal). (2) Transportasi: sewa motor (Rp 60.000-80.000/hari) atau mobil+driver (Rp 500.000-700.000/hari). Grab/Gojek tersedia di area tertentu. (3) Etika budaya: hormati upacara adat, kenakan sarung saat masuk pura, tidak boleh masuk pura saat haid. (4) Keamanan: waspada penipuan wisata, jangan beli barang ilegal, hati-hati di pantai (arus kuat). (5) Kesehatan: bawa obat-obatan pribadi, minum air mineral kemasan. (6) Budget perhari: backpacker Rp 300.000, standar Rp 700.000, comfort Rp 1.500.000, luxury Rp 3.000.000+.",
+    "tags": ["tips", "bali", "perjalanan", "budget", "transportasi", "etika", "keamanan"]
+  },
+  {
+    "id": "tips_002",
+    "category": "tips_perjalanan",
+    "title": "Tips Liburan Hemat di Indonesia",
+    "content": "Tips liburan hemat di destinasi wisata Indonesia: (1) Pesan tiket pesawat 1-3 bulan sebelum keberangkatan untuk harga terbaik. Gunakan website perbandingan harga. (2) Manfaatkan promo low season - harga hotel dan paket wisata bisa 30-50% lebih murah. (3) Pilih penginapan strategis dekat transportasi publik. (4) Makan di warung lokal - lebih murah dan autentik. Hindari restoran di area turis untuk makan sehari-hari. (5) Gunakan transportasi umum: Trans Jogja, Trans Sarbagita (Bali), Damri bandara. (6) Beli oleh-oleh di pasar tradisional, bukan toko souvenir di area wisata (harga bisa 2-3x lebih mahal). (7) Ikut open trip untuk destinasi seperti Raja Ampat, Labuan Bajo - lebih hemat dibanding private trip.",
+    "tags": ["tips", "hemat", "budget", "promo", "open trip", "liburan", "Indonesia"]
+  },
+  {
+    "id": "tips_003",
+    "category": "tips_perjalanan",
+    "title": "Dokumen Perjalanan dan Visa",
+    "content": "Informasi dokumen perjalanan untuk wisata di Indonesia: (1) WNI: KTP atau Paspor cukup untuk perjalanan domestik. (2) WNA: Paspor yang masih berlaku minimal 6 bulan. Visa: Bebas visa untuk 169 negara melalui program Visa Bebas Kunjungan (B211A) selama 30 hari, dapat diperpanjang 30 hari. Visa on Arrival tersedia di bandara dan pelabuhan internasional. (3) Dokumen tambahan untuk aktivitas tertentu: sertifikat diving untuk wisata diving, izin pendakian untuk gunung tertentu (Rinjani, Semeru). (4) Asuransi perjalanan sangat direkomendasikan terutama untuk wisata petualangan. (5) Simpan salinan dokumen penting secara digital dan fisik.",
+    "tags": ["dokumen", "visa", "paspor", "KTP", "WNA", "asuransi", "perjalanan"]
+  },
+  {
+    "id": "kuliner_001",
+    "category": "kuliner",
+    "title": "Kuliner Khas Bali yang Wajib Dicoba",
+    "content": "Kuliner khas Bali yang harus dicoba: (1) Babi Guling - babi panggang dengan bumbu khas Bali, terkenal di warung Ibu Oka Ubud. (2) Bebek Betutu - bebek yang dimasak dengan bumbu betutu dan dibungkus daun pisang, dimasak lambat. (3) Ayam Betutu - versi ayam dari bebek betutu. (4) Lawar - campuran sayuran, daging cincang, kelapa parut dengan bumbu khas. (5) Sate Lilit - sate berbumbu yang dililitkan pada batang serai. (6) Nasi Campur Bali - nasi dengan berbagai lauk khas Bali. (7) Jaja Bali - kue tradisional Bali. (8) Es Daluman - minuman segar khas Bali. Rekomendasi tempat makan: Warung lokal di Ubud, Seminyak, dan Sanur untuk pengalaman autentik. Harga berkisar Rp 25.000 - 100.000 untuk makanan lokal.",
+    "tags": ["kuliner", "bali", "makanan", "babi guling", "betutu", "sate lilit", "nasi campur"]
+  },
+  {
+    "id": "kuliner_002",
+    "category": "kuliner",
+    "title": "Kuliner Khas Yogyakarta",
+    "content": "Kuliner khas Yogyakarta yang terkenal: (1) Gudeg - nasi dengan nangka muda yang dimasak manis, ada versi kering dan basah. Terkenal di Gudeg Wijilan dan Gudeg Yu Djum. (2) Bakpia - kue dengan isi kacang hijau atau coklat, oleh-oleh khas Jogja. (3) Soto Ayam Yogya - soto dengan kuah bening dan ayam kampung. (4) Wedang Ronde - minuman hangat dengan bola-bola ketan berisi kacang tanah. (5) Oseng Mercon - tumisan daging dengan cabai sangat pedas. (6) Angkringan - warung khas Jogja yang menjual nasi kucing, sate-satean, dan minuman jahe. (7) Es Dawet Hitam - minuman tradisional. Kawasan kuliner: Jalan Malioboro, Jalan Prawirotaman, Pasar Beringharjo untuk kuliner pagi.",
+    "tags": ["kuliner", "yogyakarta", "jogja", "gudeg", "bakpia", "angkringan", "soto"]
+  },
+  {
+    "id": "event_001",
+    "category": "event_wisata",
+    "title": "Festival dan Event Wisata Bali",
+    "content": "Event dan festival wisata di Bali sepanjang tahun: (1) Nyepi (Tahun Baru Saka Bali) - sekitar Maret/April, seluruh Bali sunyi selama 24 jam, ada pawai Ogoh-ogoh sehari sebelumnya. (2) Galungan dan Kuningan - perayaan kemenangan dharma, jalanan dihiasi penjor bambu. (3) Bali Arts Festival (Juni-Juli) - festival seni budaya bulanan di Denpasar. (4) Bali Spirit Festival (sekitar April) - festival yoga, musik, dan tari internasional di Ubud. (5) Kuta Carnival (sekitar September-Oktober) - festival budaya dan pantai. (6) Nusa Dua Fiesta (Oktober) - festival internasional di kawasan resort mewah. Catatan: Saat Nyepi, bandara ditutup dan tidak ada aktivitas publik.",
+    "tags": ["event", "festival", "bali", "nyepi", "galungan", "bali arts festival", "budaya"]
+  },
+  {
+    "id": "event_002",
+    "category": "event_wisata",
+    "title": "Event Wisata Yogyakarta",
+    "content": "Event dan festival wisata di Yogyakarta: (1) Sekaten - perayaan menyambut Maulid Nabi, berlangsung selama sebulan di Alun-alun Utara, ada pasar malam dan gamelan Sekaten. (2) Grebeg Maulud - prosesi Keraton Yogyakarta pada puncak Sekaten. (3) Festival Kesenian Yogyakarta (FKY, Juni-Juli) - festival seni dan budaya multi-venue di seluruh Yogyakarta. (4) Jogja International Heritage Walk (JIHW, November) - jalan santai keliling kota warisan budaya. (5) Biennale Jogja (Oktober-November, dua tahunan) - pameran seni kontemporer internasional. (6) Prambanan Jazz Festival (Juni/Juli) - konser jazz di latar belakang Candi Prambanan yang ikonik.",
+    "tags": ["event", "festival", "yogyakarta", "sekaten", "FKY", "prambanan jazz", "budaya"]
+  },
+  {
+    "id": "transport_001",
+    "category": "transportasi",
+    "title": "Transportasi Antar Pulau di Indonesia",
+    "content": "Panduan transportasi antar pulau di Indonesia: (1) Pesawat - cara tercepat, banyak maskapai domestik: Garuda Indonesia (full service), Lion Air, Citilink, Batik Air, Wings Air. Beli tiket jauh hari untuk harga terbaik. (2) Kapal Laut - alternatif ekonomis, dioperasikan PELNI untuk rute jarak jauh. Feri untuk rute pendek (Bali-Lombok, Bali-Jawa). (3) Rute populer: Jakarta-Bali 1,5-2 jam pesawat, Jakarta-Yogyakarta 1 jam pesawat atau 7-8 jam kereta, Bali-Lombok 20 menit pesawat atau 4-5 jam feri, Bali-Labuan Bajo 1-1,5 jam pesawat. (4) Kereta Api (Jawa) - PT KAI mengoperasikan kereta dari Jakarta ke Yogyakarta, Surabaya, Bandung. Pesan tiket di KAI Access atau stasiun.",
+    "tags": ["transportasi", "pesawat", "kapal", "feri", "kereta", "antar pulau", "Indonesia"]
+  },
+  {
+    "id": "transport_002",
+    "category": "transportasi",
+    "title": "Transportasi Lokal di Destinasi Wisata",
+    "content": "Panduan transportasi lokal di berbagai destinasi wisata: Di Bali: (1) Sewa motor Rp 60.000-80.000/hari (SIM internasional diperlukan untuk WNA). (2) Sewa mobil + sopir Rp 500.000-700.000/hari. (3) Grab/GoJek tersedia di Denpasar, Kuta, Seminyak. (4) Taksi Blue Bird resmi. Di Yogyakarta: (1) Trans Jogja (bus) Rp 3.500/perjalanan. (2) Becak dan andong untuk jarak dekat. (3) Sewa motor Rp 60.000-80.000/hari. (4) Grab/GoJek tersedia. Di Jakarta: MRT, LRT, Busway Transjakarta, Commuter Line, Grab/GoJek. Tips: Selalu konfirmasi tarif sebelum naik taksi/ojek non-aplikasi. Hindari calo dan tawaran transportasi tidak resmi di bandara.",
+    "tags": ["transportasi", "lokal", "motor", "taxi", "grab", "gojek", "trans jogja", "bali", "yogyakarta"]
+  }
+]
